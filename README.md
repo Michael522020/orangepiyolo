@@ -99,4 +99,4 @@ GitHub上传.md           本仓库的打包与上传说明
 
 ## 许可
 
-MIT © 2026 Michael522020（详见 [](./LICENSE)）
+MIT © 2026 Michael522020（详见仓库根目录的 `LICENSE` 文件）
