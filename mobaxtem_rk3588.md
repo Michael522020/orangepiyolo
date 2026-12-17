@@ -2,7 +2,7 @@
 
 电脑上的压缩包仍是这一份：
 
-`D:\1016homework\orangepiyolo\orange_pi_deploy.zip`
+`<本地工作目录>/orange_pi_deploy.zip`
 
 传到 RK3588 的操作和传到 Orange Pi AI Pro 相同：MobaXterm 的 SSH 加上左边的 SFTP，把 zip 拖进板子家目录再解压。
 
@@ -70,7 +70,7 @@ pwd
 
 把电脑上的这个文件拖进左边窗口：
 
-`D:\1016homework\orangepiyolo\orange_pi_deploy.zip`
+`<本地工作目录>/orange_pi_deploy.zip`
 
 拖进去之后等进度条走完。也可以在左边空白处右键 **Upload to current folder**，选中同一个 zip。
 
