@@ -2,7 +2,7 @@
 
 压缩包在电脑上的位置：
 
-`D:\1016homework\orangepiyolo\orange_pi_deploy.zip`
+`<本地工作目录>/orange_pi_deploy.zip`
 
 大约 11 MB。里面是：
 
@@ -61,7 +61,7 @@ MobaXterm 和 `scp` 都填 `172.26.49.9`。电脑要能访问 `172.26.49.0/16` �
 
 ```powershell
 ssh HwHiAiUser@172.26.49.9 "mkdir -p ~/gesture"
-scp D:\1016homework\orangepiyolo\orange_pi_deploy.zip HwHiAiUser@172.26.49.9:~/gesture/
+scp <本地工作目录>/orange_pi_deploy.zip HwHiAiUser@172.26.49.9:~/gesture/
 ```
 
 连上以后，窗口左边会出现一个文件浏览器，那就是 SFTP。右边是开发板的终端。
@@ -86,7 +86,7 @@ pwd
 
 把电脑上的这个文件拖进左边窗口：
 
-`D:\1016homework\orangepiyolo\orange_pi_deploy.zip`
+`<本地工作目录>/orange_pi_deploy.zip`
 
 拖进去之后等进度条走完。也可以在左边空白处右键 **Upload to current folder**，选中同一个 zip。
 
